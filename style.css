@@ -1,0 +1,135 @@
+#header{
+    background-color: #c6c6c636;
+    border-radius: 30px;
+    color: white;
+    box-shadow: 0 5px 13px rgba(0, 0, 0, 0.3);
+    width: 70%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 10px;
+}
+body{
+    background-color: #1b1b1b;
+     margin: 0px;
+
+}
+#all-content{
+    height: 90vh;
+    margin: 0px;
+}
+#main-content{
+    width: 100%;
+    height:100%;
+    margin: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+#grid-container{
+    background-color: yellow;
+    display: grid;
+    grid-template-columns: auto auto auto;
+    padding: 50px;
+    border: #4d4d4d solid 10px;
+    border-radius: 30px;
+    box-shadow: 0px 5px 13px rgba(0, 0, 0, 0.9);
+    aspect-ratio: 1 / 1;
+    height: 120%;
+}
+#header-and-border-wrapper{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 40%;
+}
+.square {
+    width: 100px;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: none;
+    cursor: pointer;
+transition: all 0.3s ;
+}
+.square:hover{
+   background-color: #c6b439;
+}
+.action-button{
+    font-size: 30px;
+    padding: 7px 30px;
+    border-radius: 30px;
+    box-shadow: 0 5px 13px rgba(0, 0, 0, 0.3);
+    color: white;
+    border: none;
+    background-color: rgb(84, 60, 172);
+    cursor: pointer;
+    transition: all 0.3s ;
+    margin-top: 10px;
+}
+.action-button:hover{
+    box-shadow: 0 5px 13px rgba(0, 0, 0, 0.7);
+        background-color: rgb(137, 105, 240);
+
+}
+
+/* صندوق الفوز */
+.modal {
+    display: none;
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.7);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    display: flex;
+}
+
+.modal-content {
+    background-color: #1b1b1b;
+    color: #fff;
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    font-size: 32px;
+    box-shadow: 0 0 30px #ff0;
+    animation: popIn 0.5s ease;
+}
+
+.modal-content button {
+    margin-top: 20px;
+    padding: 10px 30px;
+    font-size: 18px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+    background: linear-gradient(45deg,#ff6b6b,#f06595);
+    color: #fff;
+    transition: transform 0.2s;
+}
+
+.modal-content button:hover {
+    transform: scale(1.1);
+}
+
+@keyframes popIn {
+  0% {transform: scale(0.5); opacity:0;}
+  100% {transform: scale(1); opacity:1;}
+}
+
+.square-content.x {
+    color: #1e90ff; 
+}
+.square-content.o {
+    color: #ff3b3b;
+}
+.square.winner {
+    background-color: #ffd700; 
+    box-shadow: 0 0 20px #ffd700;
+}
+
